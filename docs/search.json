@@ -33,9 +33,9 @@
   {
     "objectID": "resume.html",
     "href": "resume.html",
-    "title": "Isaac Newtons’s CV",
+    "title": "Noah Hooper",
     "section": "",
-    "text": "Physicist, Mathematician, Cambridge professor.\n\nisaac@applesdofall.org | My wikipedia page\n\n\n\nStanding on the shoulders of giants\n\n\nLaws of motion, gravitation, minting coins, disliking Robert Hooke\n\n\n\nCooling, power series, optics, alchemy, planetary motions, apples.\n\n\n\n\n1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow\n\n\n\n\n2012 President, Royal Society, London, UK\nAssociate, French Academy of Science, Paris, France\n\n\n\n\n\n\n1669 Newton Sir I, De analysi per æquationes numero terminorum infinitas.\n1669 Lectiones opticæ.\netc. etc. etc.\n\n\n\n2012 Infinitesimal calculus for solutions to physics problems, SMBC patent 001\n\n\n\n\n1600 Royal Mint, London\n\nWarden\nMinted coins\n\n1600 Lucasian professor of Mathematics, Cambridge University"
+    "text": "Bachelor of Science in Business Analytics\nRexburg, ID | Expected Graduation: April 2027"
   },
   {
     "objectID": "resume.html#currently",
@@ -47,9 +47,9 @@
   {
     "objectID": "resume.html#education",
     "href": "resume.html#education",
-    "title": "Isaac Newtons’s CV",
+    "title": "Noah Hooper",
     "section": "",
-    "text": "1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow"
+    "text": "Bachelor of Science in Business Analytics\nRexburg, ID | Expected Graduation: April 2027"
   },
   {
     "objectID": "resume.html#awards",
@@ -300,9 +300,9 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "about me",
+    "title": "About Me",
     "section": "",
-    "text": "MarkDown Basics"
+    "text": "This is a showcase of Data Science projects and analysis. It shows the development of data cleansing, visualization, and analysis as I developed and learned these skills.\n\n\n\nPython\nSQL\nData cleansing\nData extraction\nData visualization\nData analysis"
   },
   {
     "objectID": "index.html#title-2-header",
@@ -363,5 +363,33 @@
       "Story Telling",
       "Project 3"
     ]
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "About Me",
+    "section": "",
+    "text": "Python\nSQL\nData cleansing\nData extraction\nData visualization\nData analysis"
+  },
+  {
+    "objectID": "resume.html#professional-experience",
+    "href": "resume.html#professional-experience",
+    "title": "Noah Hooper",
+    "section": "Professional Experience",
+    "text": "Professional Experience\n\nTesting Proctor\nBrigham Young University-Idaho\nApril 2025 – July 2026\n\nHandled and maintained sensitive testing materials.\nMonitored students to maintain a safe and secure testing environment.\nInstructed students on testing procedures and requirements.\n\n\n\nParking Attendant\nWalmart Arkansas Music Pavilion\n\nProvided parking directions and assistance to patrons.\nCoordinated traffic flow during patron departure.\nHelped maintain a safe environment for venue guests.\n\n\n\nSite Supervisor\nCity of Bentonville – Parks and Recreation\nBentonville, AR | March 2021 – August 2023\n\nSupervised three city recreation facilities.\nEnsured the safety of youth sports participants.\nPrepared equipment for youth sporting activities.\n\n\n\nSummer Camp Counselor\nCity of Bentonville – Parks and Recreation\nBentonville, AR | June 2021 – August 2023\n\nLed summer camp activities for children.\nSupervised participants to maintain a safe camp environment.\n\n\n\nIce Rink Attendant\nCity of Bentonville – Parks and Recreation\nBentonville, AR | November 2021 – February 2023\n\nEnsured the safety of ice rink participants.\nMaintained ice skating equipment.\nMaintained ice rink conditions."
+  },
+  {
+    "objectID": "resume.html#skills",
+    "href": "resume.html#skills",
+    "title": "Noah Hooper",
+    "section": "Skills",
+    "text": "Skills\n\nTechnical Skills\n\nMicrosoft Excel\nMicrosoft Power BI\nSQL\nPython\nDAX\nPolars\nData cleansing and visualization\nData analysis\n\n\n\nLeadership and Operations\n\nAttention to detail\nStrong work ethic\nResponsibility and reliability\nClear communication\nTeam leadership\nFacility supervision"
+  },
+  {
+    "objectID": "resume.html#professional-links",
+    "href": "resume.html#professional-links",
+    "title": "Noah Hooper",
+    "section": "Professional Links",
+    "text": "Professional Links\n\nGitHub"
   }
 ]
